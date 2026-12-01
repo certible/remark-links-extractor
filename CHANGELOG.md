@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.1](https://github.com/certible/remark-links-extractor/compare/v1.0.0...v1.0.1) (2026-12-01)
+
+
+### Bug Fixes
+
+* **ci:** pass only the backup secrets ([#36](https://github.com/certible/remark-links-extractor/issues/36)) ([3a94994](https://github.com/certible/remark-links-extractor/commit/3a94994c537c47b678b4b1ef9f21a66b97588417))
+
 ## 1.0.0 (2025-03-04)
 
 
