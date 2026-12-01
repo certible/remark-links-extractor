@@ -12,4 +12,6 @@ permissions:
 jobs:
   call-backup:
     uses: certible/.github/.github/workflows/backup.yml@main
-    secrets: inherit
+    secrets:
+      ORG_AWS_BACKUP_ROLE_ARN: ${{ secrets.ORG_AWS_BACKUP_ROLE_ARN }}
+      ORG_AWS_BACKUP_BUCKET_NAME: ${{ secrets.ORG_AWS_BACKUP_BUCKET_NAME }}
